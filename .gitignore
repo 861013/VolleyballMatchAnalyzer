@@ -1,0 +1,10 @@
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+*.xlsx
